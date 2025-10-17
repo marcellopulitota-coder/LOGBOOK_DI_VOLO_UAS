@@ -1,0 +1,5 @@
+{
+  "name": "LOGBOOK DI VOLO UAS",
+  "description": "Registro di volo digitale per UAS. Traccia voli, batterie e aeromobili. Consente l'inserimento, l'aggiornamento, la cancellazione, il salvataggio e il caricamento dei dati, oltre all'esportazione per Apple Numbers.",
+  "requestFramePermissions": []
+}
